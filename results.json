@@ -1,0 +1,40 @@
+{
+  "agent": "GDWYURJGEJ3WSCDALLIQIGZI54EUCKH6Q66QFE7YSWGF44AKYKEA7TFE",
+  "vendor": "GCOAH5AQDCHLQLXV352WDXVST4TS2NQ5JJTMSBC7JSGSYYYKCUXGJ52H",
+  "results": [
+    {
+      "proposal": "pay vendor for API credits",
+      "decision": "PAID",
+      "amount_xlm": 2.5,
+      "tx": "3b48e8d052c3ff08aeabb36803ec81b7222c4c7005649494750a3b8db95710f1"
+    },
+    {
+      "proposal": "pay unknown address",
+      "decision": "REJECTED",
+      "reasons": [
+        "destination not allowlisted"
+      ]
+    },
+    {
+      "proposal": "pay vendor huge amount",
+      "decision": "REJECTED",
+      "reasons": [
+        "over per-payment cap 5.0 XLM",
+        "over daily cap 12.0 XLM"
+      ]
+    },
+    {
+      "proposal": "pay vendor second invoice",
+      "decision": "PAID",
+      "amount_xlm": 3.0,
+      "tx": "65f77338144392bb12311351b9eeb0a0a9b317f571881808bf8eaa381dea88bc"
+    },
+    {
+      "proposal": "pay vendor no memo",
+      "decision": "REJECTED",
+      "reasons": [
+        "audit memo required"
+      ]
+    }
+  ]
+}
